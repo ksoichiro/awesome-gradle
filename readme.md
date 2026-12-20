@@ -77,6 +77,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome), [awesome-gul
 
 - [gradle-apt-plugin](https://github.com/tbroyer/gradle-apt-plugin) - Make it easier/safer to use Java annotation processors.
 - [vertx-gradle-plugin](https://github.com/darylteo/vertx-gradle-plugin) - Unofficial plugin for starting Vert.x projects.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Web application development
 
